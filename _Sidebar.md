@@ -1,2 +1,2 @@
-- Upgrades
-  - Tax
+- [Upgrades](https://github.com/adizere/foam-trial/wiki/Upgrades)
+  - [Tax](https://github.com/adizere/foam-trial/wiki/Tax)
